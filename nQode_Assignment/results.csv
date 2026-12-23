@@ -1,0 +1,5 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains alcohol (22.00 EUR), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,Software of 480.00 EUR is over the 200 EUR limit. Reviewer should confirm the need and approve.
+3,accommodation,110.00,APPROVED,Amount matches the document (110.00 EUR). Accommodation of 110.00 EUR/night is within the 120 EUR limit.
+4,meal,60.00,APPROVED,Amount matches the document (60.00 EUR). Client meal with Omega Ltd is within the 80 EUR limit.
